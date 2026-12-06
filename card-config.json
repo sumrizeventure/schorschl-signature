@@ -1,0 +1,37 @@
+{
+  "slug": "schorschl",
+  "business_name": "Schorschl Kleinkunstkneipe",
+  "page_title": "Schorschl Kleinkunstkneipe Bewertung",
+  "pages_base": "https://sumrizeventure.github.io/schorschl-signature/",
+  "repo": "github.com/sumrizeventure/schorschl-signature",
+  "review_url": "https://search.google.com/local/writereview?placeid=ChIJ06UcToebpEcRXNHWadSk_60",
+  "colors": {
+    "border": "#DADCE0",
+    "divider": "#E8EAED",
+    "stars": "#FBBC04",
+    "headline": "#1E1E1E",
+    "body": "#555555",
+    "button_bg": "#000000",
+    "button_text": "#FFFFFF"
+  },
+  "headline_size": 15,
+  "logo": {
+    "file": "schorschl-logo.png",
+    "width": 180,
+    "height": 93,
+    "tile": true,
+    "alt": "Schorschl Kleinkunstkneipe",
+    "alt_style": {
+      "color": "#000000",
+      "font_size": 18,
+      "italic": false
+    }
+  },
+  "badge_file": "google-g.png",
+  "copy": {
+    "headline": "Wie war dein Abend?",
+    "body": "Deine Bewertung hilft anderen, Kleinkunst und gemütliche Abende im Schorschl zu entdecken. Danke für deinen Besuch – <nowrap>dein Schorschl-Team!</nowrap>",
+    "button": "Jetzt auf Google bewerten"
+  },
+  "code_txt": false
+}
