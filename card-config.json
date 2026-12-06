@@ -33,5 +33,14 @@
     "body": "Deine Bewertung hilft anderen, Kleinkunst und gemütliche Abende im Schorschl zu entdecken. Danke für deinen Besuch – <nowrap>dein Schorschl-Team!</nowrap>",
     "button": "Jetzt auf Google bewerten"
   },
+  "feedback": {
+    "question": "Etwas hat nicht gepasst?",
+    "sentence": "Schreib uns {link}.",
+    "link_text": "hier",
+    "email": "info@schorschl.de",
+    "subject": "Feedback zu meinem Besuch",
+    "title": "E-Mail an die Kleinkunstkneipe Schorschl schreiben",
+    "color": "#80868B"
+  },
   "code_txt": false
 }
