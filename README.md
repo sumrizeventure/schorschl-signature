@@ -11,13 +11,14 @@ Card for an email signature that opens the Schorschl's Google review page.
 To change the logo, add a new file (e.g. `schorschl-logo-v2.png`) and make a new signature.
 
 `card-config.json` is the source for the card (`render_card.py` in the email-review-widget
-skill). The logo is the original from a screenshot (about 100 px wide), enlarged and lightly sharpened.
+skill). Since the sharp logo arrived, the cards use `schorschl-logo-v2.png` and
+`schorschl-card-face-v2.png`; the older soft images stay online for emails already sent.
 
 ## Premium variant
 
 - **Card page:** https://sumrizeventure.github.io/schorschl-signature/schorschl-premium-review-widget.html
 - Same text and links; the logo sits on a black "card face" image (`schorschl-card-face.png`,
-  graphite with a soft shadow, no chip). Source: `card-config-premium.json`.
+  graphite with a soft shadow, no chip; now `schorschl-card-face-v2.png`). Source: `card-config-premium.json`.
 
 ## GoHighLevel (automatic emails)
 
