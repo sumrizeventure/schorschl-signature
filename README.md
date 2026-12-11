@@ -12,3 +12,15 @@ To change the logo, add a new file (e.g. `schorschl-logo-v2.png`) and make a new
 
 `card-config.json` is the source for the card (`render_card.py` in the email-review-widget
 skill). The logo is the original from a screenshot (about 100 px wide), enlarged and lightly sharpened.
+
+## Premium variant
+
+- **Card page:** https://sumrizeventure.github.io/schorschl-signature/schorschl-premium-review-widget.html
+- Same text and links; the logo sits on a black "card face" image (`schorschl-card-face.png`,
+  graphite with a soft shadow, no chip). Source: `card-config-premium.json`.
+
+## GoHighLevel (automatic emails)
+
+GHL's workflow email editor rewrites normal card code. Paste the content of `ghl-code.txt`
+(normal card) or `ghl-code-premium.txt` (premium card) into the Send Email editor's source view:
+the card as an image linked to the review page, plus the feedback line as an image linked to the email.

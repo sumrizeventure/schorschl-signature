@@ -1,0 +1,48 @@
+{
+  "slug": "schorschl-premium",
+  "business_name": "Schorschl Kleinkunstkneipe",
+  "page_title": "Schorschl Kleinkunstkneipe Bewertung Premium",
+  "pages_base": "https://sumrizeventure.github.io/schorschl-signature/",
+  "repo": "github.com/sumrizeventure/schorschl-signature",
+  "review_url": "https://search.google.com/local/writereview?placeid=ChIJ06UcToebpEcRXNHWadSk_60",
+  "colors": {
+    "border": "#DADCE0",
+    "divider": "#E8EAED",
+    "stars": "#FBBC04",
+    "headline": "#1E1E1E",
+    "body": "#555555",
+    "button_bg": "#000000",
+    "button_text": "#FFFFFF"
+  },
+  "headline_size": 15,
+  "logo": {
+    "file": "schorschl-card-face.png",
+    "width": 264,
+    "height": 182,
+    "tile": false,
+    "alt": "Schorschl Kleinkunstkneipe",
+    "alt_style": {
+      "color": "#000000",
+      "font_size": 18,
+      "italic": false
+    }
+  },
+  "badge_file": "google-g.png",
+  "copy": {
+    "headline": "Wie war dein Abend?",
+    "body": "Deine Bewertung hilft anderen, Kleinkunst und gemütliche Abende im Schorschl zu entdecken. Danke für deinen Besuch – <nowrap>dein Schorschl-Team!</nowrap>",
+    "button": "Jetzt auf Google bewerten"
+  },
+  "feedback": {
+    "question": "Etwas hat nicht gepasst?",
+    "sentence": "Schreib uns {link}.",
+    "link_text": "hier",
+    "email": "info@schorschl.de",
+    "subject": "Feedback zu meinem Besuch",
+    "title": "E-Mail an die Kleinkunstkneipe Schorschl schreiben",
+    "color": "#80868B"
+  },
+  "code_txt": false,
+  "style": "premium",
+  "outline": false
+}
