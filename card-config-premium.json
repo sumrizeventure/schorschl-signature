@@ -16,7 +16,7 @@
  },
  "headline_size": 19,
  "logo": {
-  "file": "schorschl-card-face-v3.png",
+  "file": "schorschl-card-face-v4.png",
   "width": 284,
   "height": 204,
   "tile": false,
@@ -63,13 +63,16 @@
   "top": "#3A3A3C",
   "mid": "#121212",
   "bottom": "#000000",
-  "shadow": "0 10px 20px -10px rgba(0,0,0,0.55)"
+  "shadow": "0 10px 20px -10px rgba(0,0,0,0.55)",
+  "image": "schorschl-cta-v1.png",
+  "image_width": 284,
+  "image_height": 70
  },
  "face": {
   "source": "logo-source.webp",
   "bg": "dark",
   "mode": "color",
   "finish": "luxe",
-  "note": "sharp logo, luxe finish; output schorschl-card-face-v3.png (284x204)"
+  "note": "sharp logo, luxe finish (no light edge); output schorschl-card-face-v4.png (284x204)"
  }
 }

@@ -17,12 +17,15 @@ skill). Since the sharp logo arrived, the cards use `schorschl-logo-v2.png` and
 ## Premium variant ("Twin" design since Dec 2026)
 
 - **Card page:** https://sumrizeventure.github.io/schorschl-signature/schorschl-premium-review-widget.html
-- Same text and links. The logo sits on a black "card face" image with a layered shadow and
-  a light top edge (`schorschl-card-face-v3.png`, make_card_face.py `--finish luxe`). The
-  button is its "twin": same 13px corners and 236px width, black gradient.
+- Same text and links. The logo sits on a black "card face" image with a layered shadow
+  (`schorschl-card-face-v4.png`, make_card_face.py `--finish luxe`, no light edge).
+- The button is its "twin" (same 13px corners and 236px width, black gradient) and is an
+  **image** (`schorschl-cta-v1.png`, 284x70, same width as the card face so both scale together):
+  Gmail's dark mode on phones flips HTML text colors but not gradients, which made the text of
+  an HTML gradient button unreadable.
 - Source: `card-config-premium.json`. Its `button`, `card_radius`, `card_shadow` etc. keys need
   the twin-capable `render_card.py` (being added to the skill); older renderers ignore them.
-- Older premium images (`schorschl-card-face.png`, `-v2`) stay online for emails already sent.
+- Older premium images (`schorschl-card-face.png`, `-v2`, `-v3`) stay online for emails already sent.
 
 ## GoHighLevel (automatic emails)
 
