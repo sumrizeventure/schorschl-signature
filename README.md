@@ -14,14 +14,18 @@ To change the logo, add a new file (e.g. `schorschl-logo-v2.png`) and make a new
 skill). Since the sharp logo arrived, the cards use `schorschl-logo-v2.png` and
 `schorschl-card-face-v2.png`; the older soft images stay online for emails already sent.
 
-## Premium variant
+## Premium variant ("Twin" design since Dec 2026)
 
 - **Card page:** https://sumrizeventure.github.io/schorschl-signature/schorschl-premium-review-widget.html
-- Same text and links; the logo sits on a black "card face" image (`schorschl-card-face.png`,
-  graphite with a soft shadow, no chip; now `schorschl-card-face-v2.png`). Source: `card-config-premium.json`.
+- Same text and links. The logo sits on a black "card face" image with a layered shadow and
+  a light top edge (`schorschl-card-face-v3.png`, make_card_face.py `--finish luxe`). The
+  button is its "twin": same 13px corners and 236px width, black gradient.
+- Source: `card-config-premium.json`. Its `button`, `card_radius`, `card_shadow` etc. keys need
+  the twin-capable `render_card.py` (being added to the skill); older renderers ignore them.
+- Older premium images (`schorschl-card-face.png`, `-v2`) stay online for emails already sent.
 
 ## GoHighLevel (automatic emails)
 
 GHL's workflow email editor rewrites normal card code. Paste the content of `ghl-code.txt`
-(normal card) or `ghl-code-premium.txt` (premium card) into the Send Email editor's source view:
+(normal card) or `ghl-code-premium.txt` (premium card, still the pre-Twin design) into the Send Email editor's source view:
 the card as an image linked to the review page, plus the feedback line as an image linked to the email.
